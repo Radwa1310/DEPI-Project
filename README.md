@@ -30,7 +30,7 @@ The table has 52,350 customers, 941 positives, and a positive rate of 1.80%. It 
 
 Features come only from that first order: order value, freight and freight ratio, item count, category count, main category, payment value, installments, payment count, payment type, customer state, approval delay, carrier latency, late delivery, estimated delivery window, and purchase month, weekday, and hour.
 
-### 4. Main model (`ML.ipynb`)
+### 4. Main model (`ML after editing .ipynb`)
 
 Rows are sorted by delivery date and cut 70% / 15% / 15%. Random k-fold is not used, because it would train on later customers.
 
